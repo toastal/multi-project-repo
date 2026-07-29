@@ -1,1 +1,1 @@
-(import ./release.nix).myapp
+(import ./release.nix).default
