@@ -2,4 +2,5 @@ build
 result
 result-*
 .ccls-cache
+.envrc
 .direnv
